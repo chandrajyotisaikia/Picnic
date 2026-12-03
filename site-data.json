@@ -1,0 +1,266 @@
+{
+  "pass": "chanakaloi2026",
+  "info": {
+    "title": "Chanakaloi Island Resort",
+    "tagline": "Sleep in a bamboo Sang Ghar on a Brahmaputra sandbar. Bring your whole group, we handle the rest.",
+    "loc": "Hatimuria, Mayong, Morigaon, Assam - 782411",
+    "p1": "+91 93949 11676",
+    "p2": "+91 70025 81266",
+    "notes": "Advance booking is confirmed by money receipt on WhatsApp."
+  },
+  "imgs": {
+    "hero": ""
+  },
+  "menu": [
+    {
+      "id": "p1",
+      "cat": "pass",
+      "name": "Utensils & Self-Cooking Pass",
+      "price": 200,
+      "qty": "Resort utensils and cooking setup, you cook your own food",
+      "desc": "",
+      "per": "head",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m3",
+      "cat": "thali",
+      "name": "Fish Thali",
+      "price": 300,
+      "qty": "1 large pc fish",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m5",
+      "cat": "thali",
+      "name": "Chicken Thali",
+      "price": 320,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m4",
+      "cat": "thali",
+      "name": "Local Fish Thali",
+      "price": 380,
+      "qty": "1 large pc local fish",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m7",
+      "cat": "thali",
+      "name": "Butter Chicken Thali",
+      "price": 380,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m2",
+      "cat": "thali",
+      "name": "Paneer Thali",
+      "price": 380,
+      "qty": "6 pcs paneer",
+      "desc": "Vegetarian",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m6",
+      "cat": "thali",
+      "name": "Local Chicken Thali",
+      "price": 400,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m8",
+      "cat": "thali",
+      "name": "Hah Kumura Thali",
+      "price": 400,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m9",
+      "cat": "thali",
+      "name": "Til / Lai / Bamboo Shoot Pork Thali",
+      "price": 400,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m10",
+      "cat": "thali",
+      "name": "Mutton Thali",
+      "price": 480,
+      "qty": "4 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s3",
+      "cat": "st",
+      "name": "Prawn Fry",
+      "price": 200,
+      "qty": "1 plate",
+      "desc": "Crisp fried prawns",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s4",
+      "cat": "st",
+      "name": "Paneer Tikka",
+      "price": 200,
+      "qty": "1 plate",
+      "desc": "Vegetarian starter",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s1",
+      "cat": "st",
+      "name": "Chicken Dry Fry",
+      "price": 300,
+      "qty": "1 plate",
+      "desc": "Dry fried, served hot",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s2",
+      "cat": "st",
+      "name": "Pork Dry Fry",
+      "price": 450,
+      "qty": "1 plate",
+      "desc": "Dry fried, served hot",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    }
+  ],
+  "amen": [
+    {
+      "t": "Boat transfer",
+      "d": "Boats leave from the Hatimuria / Mayong ghat to the island. Share your group size and arrival time so boats can be ready for everyone.",
+      "tip": "Life jackets on board. Listen to the boatman and stay seated.",
+      "img": ""
+    },
+    {
+      "t": "Sang Ghar stays",
+      "d": "Traditional raised bamboo and thatch houses that keep you off the sand and catch the river breeze.",
+      "tip": "Great for families and small groups.",
+      "img": ""
+    },
+    {
+      "t": "Tent camping",
+      "d": "Pitch-and-sleep camping on the sandbar for larger groups, with open sky and river sounds.",
+      "tip": "Tell us how many tents your group needs.",
+      "img": ""
+    },
+    {
+      "t": "Shamianas and dining",
+      "d": "Shaded shamiana tents with open dining space, so meals stay comfortable in sun or drizzle.",
+      "tip": "Seating for school and office groups.",
+      "img": ""
+    },
+    {
+      "t": "Water and kitchen",
+      "d": "Running water, utensils and kitchen support are ready on the island.",
+      "tip": "Veg and non-veg meals are served from separate prep.",
+      "img": ""
+    },
+    {
+      "t": "Bonfire and sports",
+      "d": "Evening bonfire on the sand, plus space for cricket, football, volleyball and group games.",
+      "tip": "Bring your own bat or ball for favourites.",
+      "img": ""
+    },
+    {
+      "t": "What to pack",
+      "d": "Sun protection, comfortable footwear for sand, light layers for cool river evenings, a power bank and your ID.",
+      "tip": "Carry a small bag you can hold on the boat.",
+      "img": ""
+    }
+  ],
+  "faq": [
+    {
+      "q": "How early should we book?",
+      "a": "Book at least a week ahead for weekends and winter season. Large groups should confirm two to three weeks early."
+    },
+    {
+      "q": "What is the group size?",
+      "a": "Groups from about 10 to 150 or more are hosted. Use the estimator and send the headcount on WhatsApp."
+    },
+    {
+      "q": "How do we coordinate veg and non-veg meals?",
+      "a": "Pick thalis per head in the estimator. Tell us the veg count and non-veg count so each is prepared separately."
+    },
+    {
+      "q": "Can our group cook its own food?",
+      "a": "Yes. Add the Utensils & Self-Cooking Pass in the estimator. Your group uses the resort utensils and cooking setup and prepares its own food. Bring your own ingredients."
+    },
+    {
+      "q": "What if the river is high or the weather is bad?",
+      "a": "We check river level and weather before your date. If the boat cannot run safely, we help you move to another day."
+    },
+    {
+      "q": "Do you provide entry passes or group photos?",
+      "a": "We can issue group entry passes for schools and offices, and there are good photo spots for the group souvenir picture."
+    },
+    {
+      "q": "How do we confirm?",
+      "a": "Pay the advance and receive a money receipt on WhatsApp. That receipt is your booking confirmation."
+    }
+  ],
+  "steps": [
+    [
+      "Reach Hatimuria, Mayong",
+      "Travel to Mayong in Morigaon district and follow the road to Hatimuria ghat. Share your live location with us if you get lost."
+    ],
+    [
+      "Confirm on WhatsApp",
+      "Send date, headcount, stay type and food choices. We reply with availability and the final amount."
+    ],
+    [
+      "Pay the advance and get a money receipt",
+      "Your receipt on WhatsApp confirms the booking. Keep it for check-in."
+    ],
+    [
+      "Board the boat at the ghat",
+      "Arrive at the agreed time. Wear footwear you can walk in on sand and keep bags light."
+    ],
+    [
+      "Check in on the island",
+      "The group leader shows the receipt, we assign Sang Ghar or camping spots and walk through the island rules."
+    ]
+  ]
+}

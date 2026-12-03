@@ -6,7 +6,7 @@ Plain HTML, CSS and JS. No build step, no backend, no database.
 ## Files
 
 - `index.html`: the whole app (logo, menu, estimator, admin panel)
-- `site-data.json`: optional. Export it from Admin and commit it to publish edits for everyone.
+- `site-data.json`: default menu, prices and text. Export a new one from Admin and commit it to publish edits for everyone.
 
 ## Push to GitHub
 
