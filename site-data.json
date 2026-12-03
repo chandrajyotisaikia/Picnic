@@ -13,6 +13,127 @@
   },
   "menu": [
     {
+      "id": "v1",
+      "cat": "veg",
+      "name": "Niramish (Veg) Thali",
+      "price": 300,
+      "qty": "11 items",
+      "desc": "Rice (Bhat), Dal, Mix Veg, Salad, Chutney, Papad, Aloo Pitika, Bilahi Pitika, Begena Pitika, Achar, Sweet",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m3",
+      "cat": "thali",
+      "name": "Fish Thali",
+      "price": 480,
+      "qty": "Local fish with Aloo / Bilahi / Ou Tenga",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m5",
+      "cat": "thali",
+      "name": "Chicken Thali",
+      "price": 650,
+      "qty": "Local chicken, ethnic style, 8 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m7",
+      "cat": "thali",
+      "name": "Butter Chicken Thali",
+      "price": 600,
+      "qty": "Butter chicken, 8 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m8",
+      "cat": "thali",
+      "name": "Hah Kumura Thali",
+      "price": 600,
+      "qty": "Hah Kumura",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "m9",
+      "cat": "thali",
+      "name": "Til / Lai / Bamboo Shoot Pork Thali",
+      "price": 600,
+      "qty": "Pork curry, 8 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s1",
+      "cat": "st",
+      "name": "Chicken Dry Fry",
+      "price": 300,
+      "qty": "18–20 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s2",
+      "cat": "st",
+      "name": "Pork Dry Fry",
+      "price": 450,
+      "qty": "18–20 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s3",
+      "cat": "st",
+      "name": "Prawn Fry",
+      "price": 200,
+      "qty": "Per plate",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s4",
+      "cat": "st",
+      "name": "Paneer Tikka",
+      "price": 200,
+      "qty": "6 pcs",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
+      "id": "s5",
+      "cat": "st",
+      "name": "Peanut with Onion",
+      "price": 150,
+      "qty": "1 plate",
+      "desc": "",
+      "per": "plate",
+      "avail": true,
+      "img": ""
+    },
+    {
       "id": "p1",
       "cat": "pass",
       "name": "Utensils & Self-Cooking Pass",
@@ -24,28 +145,6 @@
       "img": ""
     },
     {
-      "id": "m3",
-      "cat": "thali",
-      "name": "Fish Thali",
-      "price": 300,
-      "qty": "1 large pc fish",
-      "desc": "",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "m5",
-      "cat": "thali",
-      "name": "Chicken Thali",
-      "price": 320,
-      "qty": "4 pcs",
-      "desc": "",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
       "id": "m4",
       "cat": "thali",
       "name": "Local Fish Thali",
@@ -53,29 +152,7 @@
       "qty": "1 large pc local fish",
       "desc": "",
       "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "m7",
-      "cat": "thali",
-      "name": "Butter Chicken Thali",
-      "price": 380,
-      "qty": "4 pcs",
-      "desc": "",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "m2",
-      "cat": "thali",
-      "name": "Paneer Thali",
-      "price": 380,
-      "qty": "6 pcs paneer",
-      "desc": "Vegetarian",
-      "per": "plate",
-      "avail": true,
+      "avail": false,
       "img": ""
     },
     {
@@ -86,29 +163,18 @@
       "qty": "4 pcs",
       "desc": "",
       "per": "plate",
-      "avail": true,
+      "avail": false,
       "img": ""
     },
     {
-      "id": "m8",
+      "id": "m2",
       "cat": "thali",
-      "name": "Hah Kumura Thali",
-      "price": 400,
-      "qty": "4 pcs",
-      "desc": "",
+      "name": "Paneer Thali",
+      "price": 380,
+      "qty": "6 pcs paneer",
+      "desc": "Vegetarian",
       "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "m9",
-      "cat": "thali",
-      "name": "Til / Lai / Bamboo Shoot Pork Thali",
-      "price": 400,
-      "qty": "4 pcs",
-      "desc": "",
-      "per": "plate",
-      "avail": true,
+      "avail": false,
       "img": ""
     },
     {
@@ -119,51 +185,7 @@
       "qty": "4 pcs",
       "desc": "",
       "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "s3",
-      "cat": "st",
-      "name": "Prawn Fry",
-      "price": 200,
-      "qty": "1 plate",
-      "desc": "Crisp fried prawns",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "s4",
-      "cat": "st",
-      "name": "Paneer Tikka",
-      "price": 200,
-      "qty": "1 plate",
-      "desc": "Vegetarian starter",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "s1",
-      "cat": "st",
-      "name": "Chicken Dry Fry",
-      "price": 300,
-      "qty": "1 plate",
-      "desc": "Dry fried, served hot",
-      "per": "plate",
-      "avail": true,
-      "img": ""
-    },
-    {
-      "id": "s2",
-      "cat": "st",
-      "name": "Pork Dry Fry",
-      "price": 450,
-      "qty": "1 plate",
-      "desc": "Dry fried, served hot",
-      "per": "plate",
-      "avail": true,
+      "avail": false,
       "img": ""
     }
   ],
@@ -223,6 +245,10 @@
     {
       "q": "How do we coordinate veg and non-veg meals?",
       "a": "Pick thalis per head in the estimator. Tell us the veg count and non-veg count so each is prepared separately."
+    },
+    {
+      "q": "What is included in the price?",
+      "a": "Thali and starter rates include sitting arrangement, boat charge, parking and other services. Overnight stay or camping charges, if any, are confirmed when you book."
     },
     {
       "q": "Can our group cook its own food?",

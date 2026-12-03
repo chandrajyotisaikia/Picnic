@@ -116,10 +116,10 @@ footer .lock svg{height:56px;width:auto}
 <svg class="art" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120q75-28 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v100H0z" fill="#0e4a5a" opacity=".85"/><path d="M0 150q75-24 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0v70H0z" fill="#e5cf98"/><path d="M0 190q100-30 200 0t200 0 200 0 200 0 200 0 200 0v30H0z" fill="#f0dfb4"/></svg>
 <div class="in"><p class="loc" id="hLoc"></p><h1 id="hTitle"></h1><p id="hTag"></p>
 <div class="cta"><a class="btn" href="#plan">Plan your group picnic</a><a class="btn ghost" href="#menu">See the thalis</a></div></div></header>
-<div class="facts"><div><b>Boat from the ghat</b><span>Hatimuria / Mayong, Morigaon</span></div><div><b>Sang Ghar & camping</b><span>Raised bamboo and thatch stays</span></div><div><b>Groups welcome</b><span>Families, schools, colleges, offices</span></div><div><b>Bonfire evenings</b><span>Games, sports and open sand</span></div></div>
+<div class="facts"><div><b>Boat from the ghat</b><span>Boat, sitting and parking included in the price</span></div><div><b>Sang Ghar & camping</b><span>Raised bamboo and thatch stays</span></div><div><b>Groups welcome</b><span>Families, schools, colleges, offices</span></div><div><b>Bonfire evenings</b><span>Games, sports and open sand</span></div></div>
 <div class="gam"></div>
 
-<section id="plan" class="band"><div class="wrap"><h2>Group picnic estimator</h2><p>Set your group, pick thalis and starters, and send the estimate straight to the resort on WhatsApp. Thalis and starters are priced per plate, the self-cooking pass per head. Boat, stay and camping charges are confirmed with you directly.</p>
+<section id="plan" class="band"><div class="wrap"><h2>Group picnic estimator</h2><p>Set your group, pick thalis and starters, and send the estimate straight to the resort on WhatsApp. Thali and starter prices include sitting arrangement, boat charge, parking and other services, and are per plate. The self-cooking pass is per head. Overnight stay or camping charges, if any, are confirmed with you directly.</p>
 <div class="est"><div class="panel">
 <label for="size">Group size: <output id="sizeO">30</output> guests</label><input type="range" id="size" min="10" max="150" value="30"><input type="number" id="sizeN" min="1" max="1000" value="30" aria-label="Exact group size">
 <label for="date">Visit date</label><input type="date" id="date">
@@ -131,7 +131,7 @@ footer .lock svg{height:56px;width:auto}
 <label for="who">Send to</label><select id="who"><option value="1">Booking: <span class="p1"></span></option><option value="2">Mriganka</option></select>
 <div class="row" style="margin-top:12px"><a class="btn" id="waSend" href="#" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn dark" id="printBtn" type="button">Print / save summary</button></div></div></div></div></section>
 
-<section id="menu"><div class="wrap"><h2>The menu</h2><p>Order for the whole group, or cook for yourselves with the resort setup. Tap Add on any line to build your estimate.</p>
+<section id="menu"><div class="wrap"><h2>The menu</h2><p>Prices include sitting arrangement, boat charge, parking and other services. Tap Add on any line to build your group estimate.</p>
 <div class="filters" id="filters" role="group" aria-label="Menu filter"></div><div class="grid" id="menuGrid"></div></div></section>
 
 <section id="island" class="dark-band"><div class="wrap"><h2>The island and campsite</h2><p>A quiet sandbar in the Brahmaputra, reached by boat, with everything a group needs set up on the sand.</p><div class="grid" id="amenGrid"></div></div></section>
@@ -156,25 +156,27 @@ const icon=c=>`<svg viewBox="0 0 64 64" class="${c||''}" aria-hidden="true">${MA
 const lockup=`<svg viewBox="0 0 330 64" role="img" aria-label="Chanakaloi Island Resort logo">${MARK.replace('id="cc"','id="cl"').replace('url(#cc)','url(#cl)')}<text x="76" y="32" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#fbf4e0">Chanakaloi</text><text x="76" y="54" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#f5b82e">Island Resort</text></svg>`;
 document.getElementById('fav').href='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">${MARK}</svg>`);
 
-const KEY='chanakaloi.v2',N6='Bhat, Dal, Mix Veg, Salad, Chutney, Papad';
+const KEY='chanakaloi.v3',N6='Rice (Bhat), Dal, Mix Veg, Salad, Chutney, Papad, Aloo Pitika, Bilahi Pitika, Begena Pitika, Achar, Sweet';
 const mk=(id,cat,name,price,qty,desc,per)=>({id,cat,name,price,qty,desc,per:per||'plate',avail:true,img:''});
 const DEF={pass:'chanakaloi2026',
 info:{title:'Chanakaloi Island Resort',tagline:'Sleep in a bamboo Sang Ghar on a Brahmaputra sandbar. Bring your whole group, we handle the rest.',loc:'Hatimuria, Mayong, Morigaon, Assam - 782411',p1:'+91 93949 11676',p2:'+91 70025 81266',notes:'Advance booking is confirmed by money receipt on WhatsApp.'},
 imgs:{hero:''},
-menu:[mk('p1','pass','Utensils & Self-Cooking Pass',200,'Resort utensils and cooking setup, you cook your own food','','head'),
-mk('m3','thali','Fish Thali',300,'1 large pc fish',''),
-mk('m5','thali','Chicken Thali',320,'4 pcs',''),
-mk('m4','thali','Local Fish Thali',380,'1 large pc local fish',''),
-mk('m7','thali','Butter Chicken Thali',380,'4 pcs',''),
-mk('m2','thali','Paneer Thali',380,'6 pcs paneer','Vegetarian'),
-mk('m6','thali','Local Chicken Thali',400,'4 pcs',''),
-mk('m8','thali','Hah Kumura Thali',400,'4 pcs',''),
-mk('m9','thali','Til / Lai / Bamboo Shoot Pork Thali',400,'4 pcs',''),
-mk('m10','thali','Mutton Thali',480,'4 pcs',''),
-mk('s3','st','Prawn Fry',200,'1 plate','Crisp fried prawns'),
-mk('s4','st','Paneer Tikka',200,'1 plate','Vegetarian starter'),
-mk('s1','st','Chicken Dry Fry',300,'1 plate','Dry fried, served hot'),
-mk('s2','st','Pork Dry Fry',450,'1 plate','Dry fried, served hot')],
+menu:[mk('v1','veg','Niramish (Veg) Thali',300,'11 items',N6),
+mk('m3','thali','Fish Thali',480,'Local fish with Aloo / Bilahi / Ou Tenga',''),
+mk('m5','thali','Chicken Thali',650,'Local chicken, ethnic style, 8 pcs',''),
+mk('m7','thali','Butter Chicken Thali',600,'Butter chicken, 8 pcs',''),
+mk('m8','thali','Hah Kumura Thali',600,'Hah Kumura',''),
+mk('m9','thali','Til / Lai / Bamboo Shoot Pork Thali',600,'Pork curry, 8 pcs',''),
+mk('s1','st','Chicken Dry Fry',300,'18–20 pcs',''),
+mk('s2','st','Pork Dry Fry',450,'18–20 pcs',''),
+mk('s3','st','Prawn Fry',200,'Per plate',''),
+mk('s4','st','Paneer Tikka',200,'6 pcs',''),
+mk('s5','st','Peanut with Onion',150,'1 plate',''),
+mk('p1','pass','Utensils & Self-Cooking Pass',200,'Resort utensils and cooking setup, you cook your own food','','head'),
+{...mk('m4','thali','Local Fish Thali',380,'1 large pc local fish',''),avail:false},
+{...mk('m6','thali','Local Chicken Thali',400,'4 pcs',''),avail:false},
+{...mk('m2','thali','Paneer Thali',380,'6 pcs paneer','Vegetarian'),avail:false},
+{...mk('m10','thali','Mutton Thali',480,'4 pcs',''),avail:false}],
 amen:[
 {t:'Boat transfer',d:'Boats leave from the Hatimuria / Mayong ghat to the island. Share your group size and arrival time so boats can be ready for everyone.',tip:'Life jackets on board. Listen to the boatman and stay seated.',img:''},
 {t:'Sang Ghar stays',d:'Traditional raised bamboo and thatch houses that keep you off the sand and catch the river breeze.',tip:'Great for families and small groups.',img:''},
@@ -187,6 +189,7 @@ faq:[
 {q:'How early should we book?',a:'Book at least a week ahead for weekends and winter season. Large groups should confirm two to three weeks early.'},
 {q:'What is the group size?',a:'Groups from about 10 to 150 or more are hosted. Use the estimator and send the headcount on WhatsApp.'},
 {q:'How do we coordinate veg and non-veg meals?',a:'Pick thalis per head in the estimator. Tell us the veg count and non-veg count so each is prepared separately.'},
+{q:'What is included in the price?',a:'Thali and starter rates include sitting arrangement, boat charge, parking and other services. Overnight stay or camping charges, if any, are confirmed when you book.'},
 {q:'Can our group cook its own food?',a:'Yes. Add the Utensils & Self-Cooking Pass in the estimator. Your group uses the resort utensils and cooking setup and prepares its own food. Bring your own ingredients.'},
 {q:'What if the river is high or the weather is bad?',a:'We check river level and weather before your date. If the boat cannot run safely, we help you move to another day.'},
 {q:'Do you provide entry passes or group photos?',a:'We can issue group entry passes for schools and offices, and there are good photo spots for the group souvenir picture.'},
@@ -205,7 +208,7 @@ function usage(n){const e=$('#usage');if(e){const kb=Math.round(n/1024);e.textCo
 
 /* ---------- state & estimator ---------- */
 const E={size:30,sel:{}};
-const CATS={pass:['Self-cooking','s'],thali:['Signature thalis','n'],st:['Starters & dry fry','s']};
+const CATS={veg:['Niramish (Veg) thali','v'],thali:['Signature Assamese thalis','n'],st:['Starters & dry fry','s'],pass:['Self-cooking','s']};
 let filter='all';
 const items=()=>D.menu.filter(m=>m.avail);
 const byId=id=>D.menu.find(m=>m.id===id);
@@ -215,7 +218,7 @@ const total=()=>items().filter(m=>id2(m.id)).reduce((t,m)=>t+m.price*plates(m.id
 const id2=id=>id in E.sel;
 function img(src,label,small){return `<div class="ph">${src?`<img src="${src}" alt="${esc(label)}" loading="lazy">`:`<div>${icon()}<br>${small||'Photo of '+esc(label)+' goes here'}</div>`}</div>`}
 
-const SUB={pass:'Use the resort utensils and cooking setup and prepare your own food. Priced per head, for every guest in your group.',thali:'Every thali comes with 6 Niramish sides: '+N6+', plus 4 pcs of meat or 6 pcs of paneer unless noted.',st:'Priced per plate.'};
+const SUB={veg:'The base thali. Every non-veg and paneer thali includes all 11 items.',pass:'Use the resort utensils and cooking setup and prepare your own food. Priced per head, for every guest in your group.',thali:'Each thali includes all 11 Niramish items, plus the dish listed.',st:'Priced per plate.'};
 function menuCard(){const out=Object.entries(CATS).filter(([k])=>filter==='all'||filter===k).map(([k,v])=>{const L=items().filter(m=>m.cat===k);if(!L.length)return'';return `<section class="msec"><h3>${v[0]}</h3><p class="msub">${esc(SUB[k]||'')}</p>`+L.map(m=>{const on=id2(m.id);return `<div class="mrow"><div class="l1"><h4>${esc(m.name)}</h4><i class="lead"></i><b class="mp">${rs(m.price)}<small>${m.per==='head'?' / head':''}</small></b></div><div class="l2"><div>${m.img?`<img class="mt" src="${m.img}" alt="${esc(m.name)}" loading="lazy">`:''}<span>${esc(m.qty)}</span>${m.desc?`<p class="md">${esc(m.desc)}</p>`:''}</div><button class="btn sm ${on?'dark':''}" data-add="${m.id}" type="button">${on?'Added to estimate':'Add to group estimate'}</button></div></div>`}).join('')+'</section>'}).join('');return out||'<p>No items in this category yet.</p>'}
 function render(){
  const i=D.info,p1=digits(i.p1),p2=digits(i.p2);
@@ -238,7 +241,7 @@ function render(){
 }
 function msg(){
  const t=$('#type').value,d=$('#date').value,L=items().filter(m=>id2(m.id));
- return `Hello ${D.info.title}! I'd like to enquire about a group visit.\n\nGroup size: ${E.size} guests\nDate: ${d||'to be decided'}\nStay type: ${t}\n\n`+(L.length?'Food selection:\n'+L.map(m=>m.per==='head'?`- ${m.name}: ${E.size} guests x ${rs(m.price)} per head = ${rs(m.price*E.size)}`:`- ${m.name} (${m.qty}) x ${plates(m.id)} = ${rs(m.price*plates(m.id))}`).join('\n')+`\n\nEstimated total: ${rs(total())}\n`+(pass()?`\nNote: our group will cook its own food using the resort utensils and cooking setup (Utensils & Self-Cooking Pass, ${rs(pass().price)} per head for all ${E.size} guests).\n`:''):'Food: not selected yet\n')+'\nPlease share availability, boat timing and stay charges. Thank you!';
+ return `Hello ${D.info.title}! I'd like to enquire about a group visit.\n\nGroup size: ${E.size} guests\nDate: ${d||'to be decided'}\nStay type: ${t}\n\n`+(L.length?'Food selection:\n'+L.map(m=>m.per==='head'?`- ${m.name}: ${E.size} guests x ${rs(m.price)} per head = ${rs(m.price*E.size)}`:`- ${m.name} (${m.qty}) x ${plates(m.id)} = ${rs(m.price*plates(m.id))}`).join('\n')+`\n\nEstimated total: ${rs(total())}\n`+(pass()?`\nNote: our group will cook its own food using the resort utensils and cooking setup (Utensils & Self-Cooking Pass, ${rs(pass().price)} per head for all ${E.size} guests).\n`:''):'Food: not selected yet\n')+'\nPlease confirm availability, boat timing and any overnight stay charges. Thank you!';
 }
 function est(){
  const L=items().filter(m=>id2(m.id));
@@ -250,7 +253,7 @@ function totals(){$('#total').textContent=rs(total());const m=msg();$('#msgPrev'
  const p=digits($('#who').value==='2'?D.info.p2:D.info.p1);$('#waSend').href=`https://wa.me/${p}?text=${encodeURIComponent(m)}`;
  $('#bWa').href=`https://wa.me/${digits(D.info.p1)}?text=${encodeURIComponent(m)}`;
  const L=items().filter(m=>id2(m.id));
- $('#printsum').innerHTML=`<h1>${esc(D.info.title)}: group enquiry</h1><p>${esc(D.info.loc)}<br>Booking ${esc(D.info.p1)} · Mriganka ${esc(D.info.p2)}</p><p><b>Group:</b> ${E.size} guests · <b>Date:</b> ${esc($('#date').value||'to be decided')} · <b>Type:</b> ${esc($('#type').value)}</p><table><tr><th>Item</th><th>Serving</th><th>Rate</th><th>Plates</th><th>Amount</th></tr>${L.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.qty)}</td><td>${rs(m.price)}</td><td>${plates(m.id)}</td><td>${rs(m.price*plates(m.id))}</td></tr>`).join('')}<tr><th colspan="4">Estimated total</th><th>${rs(total())}</th></tr></table>${pass()?'<p><b>Self-cooking:</b> the group uses the resort utensils and cooking setup and prepares its own food, charged per head for all guests.</p>':''}<p>Boat, stay and camping charges are confirmed by the resort. This is an estimate, not a bill.</p>`;
+ $('#printsum').innerHTML=`<h1>${esc(D.info.title)}: group enquiry</h1><p>${esc(D.info.loc)}<br>Booking ${esc(D.info.p1)} · Mriganka ${esc(D.info.p2)}</p><p><b>Group:</b> ${E.size} guests · <b>Date:</b> ${esc($('#date').value||'to be decided')} · <b>Type:</b> ${esc($('#type').value)}</p><table><tr><th>Item</th><th>Serving</th><th>Rate</th><th>Plates</th><th>Amount</th></tr>${L.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.qty)}</td><td>${rs(m.price)}</td><td>${plates(m.id)}</td><td>${rs(m.price*plates(m.id))}</td></tr>`).join('')}<tr><th colspan="4">Estimated total</th><th>${rs(total())}</th></tr></table>${pass()?'<p><b>Self-cooking:</b> the group uses the resort utensils and cooking setup and prepares its own food, charged per head for all guests.</p>':''}<p>Thali and starter prices include sitting arrangement, boat charge, parking and other services. Overnight stay or camping charges, if any, are confirmed by the resort. This is an estimate, not a bill.</p>`;
 }
 function setSize(v){E.size=Math.max(1,Math.min(1000,+v||1));$('#sizeO').textContent=E.size;$('#sizeN').value=E.size;$('#size').value=Math.min(150,E.size);est()}
 document.addEventListener('click',e=>{
